@@ -1,0 +1,219 @@
+BD-SHS DATASET
+
+=================================================================
+test.csv
+=================================================================
+Shape: (5029, 4)
+
+Columns and data types:
+sentence: str
+target: str
+type: str
+hate speech: int64
+
+Missing values (including empty strings):
+sentence          0
+target         2613
+type           2613
+hate speech       0
+
+Duplicate rows:
+0
+
+Sample values (first 2 rows, shortened):
+sentence: ['। গরুর বাচ্চা কুকুরের বাচ্চা', 'অন্যায় দাবি করছে ক্রিকেটাররা অথচ দোষ নাকি বোর্ডের ? বাংলাদেশ মাতালের কারখানায় পরিনত হয়েছে।']
+target: ['ind', 'ind']
+type: ['slander', 'religion']
+hate speech: ['1', '1']
+
+Potential label distributions:
+
+type:
+type
+NaN                                       2613
+slander                                   1206
+callToViolence_slander                     384
+gender                                     318
+callToViolence                             250
+religion                                    65
+callToViolence_gender                       62
+religion_slander                            35
+gender_slander                              34
+callToViolence_religion                     25
+gender_religion                             12
+callToViolence_religion_slander             10
+callToViolence_gender_slander                8
+gender_religion_slander                      6
+callToViolence_gender_religion_slander       1
+
+hate speech:
+hate speech
+0    2613
+1    2416
+
+=================================================================
+train.csv
+=================================================================
+Shape: (40224, 4)
+
+Columns and data types:
+sentence: str
+target: str
+type: str
+hate speech: int64
+
+Missing values (including empty strings):
+sentence           0
+target         20900
+type           20900
+hate speech        0
+
+Duplicate rows:
+2
+
+Sample values (first 2 rows, shortened):
+sentence: ['.... ঐ ইন্দুর তোই মরছ নাই?', '#গেবনের শেষে আইসা আপনার মুখোশ টা খুলছে এতেই আমি মহাখুশী ✌✌আপনি তো হ র হ র করে বমি করবেন নাকি আমাদের ...']
+target: ['ind', 'ind']
+type: ['callToViolence', 'callToViolence']
+hate speech: ['1', '1']
+
+Potential label distributions:
+
+type:
+type
+NaN                                       20900
+slander                                    9814
+callToViolence_slander                     2914
+gender                                     2376
+callToViolence                             2020
+religion                                    618
+callToViolence_gender                       487
+gender_slander                              374
+religion_slander                            299
+callToViolence_religion                     184
+callToViolence_religion_slander             101
+callToViolence_gender_slander                77
+gender_religion                              38
+callToViolence_gender_religion               10
+gender_religion_slander                      10
+callToViolence_gender_religion_slander        2
+
+hate speech:
+hate speech
+0    20900
+1    19324
+
+=================================================================
+val.csv
+=================================================================
+Shape: (5028, 4)
+
+Columns and data types:
+sentence: str
+target: str
+type: str
+hate speech: int64
+
+Missing values (including empty strings):
+sentence          0
+target         2612
+type           2612
+hate speech       0
+
+Duplicate rows:
+0
+
+Sample values (first 2 rows, shortened):
+sentence: ['- চ্যার দয়া করে বমি করার সময় পলিথিনে করবেন আর সেটা বাসায় পার্সেল করে নিয়ে যাবেন! - আপনার বমির গন্ধে ...', ', জাফর সার অবশ্যই জ্ঞানী মানুষ, বাট এক কুখ্যাত শয়তান ও প্রতারক। আমি চাই উনি দীর্ঘদিন বেচে থকুক। ওনার...']
+target: ['male', 'male']
+type: ['slander', 'religion_slander']
+hate speech: ['1', '1']
+
+Potential label distributions:
+
+type:
+type
+NaN                                2612
+slander                            1249
+callToViolence_slander              363
+gender                              317
+callToViolence                      234
+religion                             66
+callToViolence_gender                51
+gender_slander                       43
+religion_slander                     39
+callToViolence_religion              21
+callToViolence_gender_slander        13
+callToViolence_religion_slander      11
+gender_religion                       5
+callToViolence_gender_religion        4
+
+hate speech:
+hate speech
+0    2612
+1    2416
+
+
+BD-FAKEDETECT DATASET
+Total rows: 5929
+Total columns: 10
+
+Parquet schema:
+<pyarrow._parquet.ParquetSchema object at 0x000001AC4C13C240>
+required group field_id=-1 schema {
+  optional binary field_id=-1 souce (String);
+  optional binary field_id=-1 title (String);
+  optional binary field_id=-1 entry-date (String);
+  optional binary field_id=-1 content/text (String);
+  optional binary field_id=-1 context/investigation description (String);
+  optional binary field_id=-1 claim_type (String);
+  optional binary field_id=-1 final_decision (String);
+  optional binary field_id=-1 Summary (String);
+  optional binary field_id=-1 label (String);
+  optional binary field_id=-1 image;
+}
+
+
+=================================================================
+BD-FakeDetect
+=================================================================
+Shape: (100, 10)
+
+Columns and data types:
+souce: str
+title: str
+entry-date: str
+content/text: str
+context/investigation description: str
+claim_type: str
+final_decision: str
+Summary: str
+label: str
+image: object
+
+Missing values (including empty strings):
+souce                                0
+title                                0
+entry-date                           0
+content/text                         0
+context/investigation description    0
+claim_type                           0
+final_decision                       0
+Summary                              0
+label                                0
+image                                0
+
+Duplicate rows:
+0
+
+Sample values (first 2 rows, shortened):
+souce: ['https://rumorscanner.com/fact-check/bangladesh-israel-india-military-operation-fake-bbc-bangla-photo...', 'https://rumorscanner.com/fact-check/amar-desh-fake-page-spread-MISLEADING-info-on-bata-incident/1453...']
+title: ['বাংলাদেশে ইসরায়েল ও ভারতের সামরিক অভিযান সংক্রান্ত গোপন বৈঠক দাবিতে বিবিসি বাংলার নামে ভুয়া ফটোকার...', 'আমার দেশ এর নামে ভুয়া পেজ থেকে বাটার ঘটনায় আটককৃতদের রাজনৈতিক পরিচয় নিয়ে বিভ্রান্তিকর প্রচারণা']
+entry-date: ['এপ্রিল 9, 2025  9:52 অপরাহ্ন', 'এপ্রিল 9, 2025  7:29 অপরাহ্ন']
+content/text: ['সম্প্রতি, ‘ভারত, ইসরাইল একসাথে বাংলাদেশে সামরিক অভিযান পরিচালনা করার জন্য দিল্লিতে গোপন বৈঠক করেছে (...', 'গাজায় ইসরায়েলি আগ্রাসনের প্রতিবাদে ৭ এপ্রিল দেশজুড়ে অনুষ্ঠিত বিক্ষোভের মধ্যে দেশের বিভিন্ন স্থানে...']
+context/investigation description: ['রিউমর স্ক্যানার টিমের অনুসন্ধানে জানা যায়, ‘ভারত, ইসরাইল একসাথে বাংলাদেশে সামরিক অভিযান পরিচালনা কর...', 'রিউমর স্ক্যানার টিমের অনুসন্ধানে জানা যায়, ‘বাটা জুতা লুটপাট যৌথ বাহিনীর অভিযানে জুতাসহ ৫৫জন আটক, স...']
+claim_type: ['international_affairs', 'political']
+final_decision: ['এছাড়াও বিবিসি বাংলার ফেসবুক পেজে প্রচারিত ফটোকার্ডের সাথে তুলনামূলক বিশ্লেষণে দেখা যায়, আলোচিত ফটো...', 'সুতরাং, দৈনিক আমার দেশ সূত্রে প্রচারিত ‘বাটা জুতা লুটপাট যৌথ বাহিনীর অভিযানে জুতাসহ ৫৫জন আটক, সবাই ছ...']
+Summary: ['‘ভারত, ইসরাইল একসাথে বাংলাদেশে সামরিক অভিযান পরিচালনা করার জন্য দিল্লিতে গোপন বৈঠক করেছে (আমেরিকা গো...', '‘বাটা জুতা লুটপাট যৌথ বাহিনীর অভিযানে জুতাসহ ৫৫জন আটক, সবাই ছাত্রলীগ ও যুবলীগ কর্মী!’ শীর্ষক তথ্যটি ...']
+label: ['False', 'False']
+ERROR reading Parquet: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte

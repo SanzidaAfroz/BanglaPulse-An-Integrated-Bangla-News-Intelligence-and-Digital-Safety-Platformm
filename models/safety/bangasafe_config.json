@@ -1,0 +1,35 @@
+
+{
+    "model_name": "BanglaSafe Combined TF-IDF",
+    "model_type": "Character + Word TF-IDF with Logistic Regression",
+    "threshold": 0.4,
+    "positive_class": 1,
+    "negative_class": 0,
+    "validation": {
+        "accuracy": 0.8964,
+        "macro_f1": 0.8963,
+        "hate_f1": 0.8932,
+        "hate_recall": 0.9019
+    },
+    "test": {
+        "accuracy": 0.8918,
+        "macro_f1": 0.8918,
+        "weighted_f1": 0.8919,
+        "class_metrics": {
+            "NON-HATE": {
+                "precision": 0.9087,
+                "recall": 0.8802,
+                "f1": 0.8942
+            },
+            "HATE": {
+                "precision": 0.8747,
+                "recall": 0.9044,
+                "f1": 0.8893
+            }
+        },
+        "confusion_matrix": [
+            [2300, 313],
+            [231, 2185]
+        ]
+    }
+}

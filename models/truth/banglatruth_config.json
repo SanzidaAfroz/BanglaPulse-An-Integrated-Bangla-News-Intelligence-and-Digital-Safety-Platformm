@@ -1,0 +1,41 @@
+{
+    "model_name": "Threshold-Tuned Logistic Regression",
+    "feature_extraction": "Combined Character + Word TF-IDF",
+    "classifier": "Logistic Regression",
+    "class_weight": "balanced",
+    "classes": [
+        "FALSE",
+        "MISLEADING",
+        "ALTERED"
+    ],
+    "thresholds": {
+        "FALSE": 0.5,
+        "MISLEADING": 0.6,
+        "ALTERED": 0.5
+    },
+    "validation": {
+        "accuracy": 0.7719,
+        "macro_f1": 0.6523
+    },
+    "test": {
+        "accuracy": 0.7515,
+        "macro_f1": 0.6205,
+        "class_metrics": {
+            "FALSE": {
+                "precision": 0.84,
+                "recall": 0.83,
+                "f1": 0.84
+            },
+            "MISLEADING": {
+                "precision": 0.46,
+                "recall": 0.41,
+                "f1": 0.44
+            },
+            "ALTERED": {
+                "precision": 0.51,
+                "recall": 0.69,
+                "f1": 0.59
+            }
+        }
+    }
+}
