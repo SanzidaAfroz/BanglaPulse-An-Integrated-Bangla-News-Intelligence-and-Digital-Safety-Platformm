@@ -1,7 +1,6 @@
-
-# Virtual environments
+# Python environments
 .venv/
-.venv-1/
+.venv-*/
 venv/
 env/
 
@@ -9,28 +8,25 @@ env/
 __pycache__/
 *.py[cod]
 
-# Environment variables and secrets
+# API keys and secrets
 .env
 .env.*
 !.env.example
 .streamlit/secrets.toml
+secrets.toml
+*api_key*
+*apikey*
 
-# Raw and intermediate datasets
-data/raw/
-data/interim/
-
-# Large processed datasets
-data/processed/*.parquet
-
-# Jupyter
-.ipynb_checkpoints/
-
-# IDE
+# Git and IDE
+.git/
 .vscode/
+.ipynb_checkpoints/
 
 # OS files
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Logs
+# Temporary files
 *.log
+*.tmp
